@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNDR Clothing</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f9f9f9;
+      color: #222;
+    }
+
+    /* Top Navbar */
+    .navbar {
+      background: #111;
+      color: white;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 15px;
+      font-size: 14px;
+    }
+
+    .navbar .brand {
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+    }
+
+    .navbar a:hover {
+      color: #aaa;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 80px 20px 30px; /* space for navbar */
+    }
+    header h1 {
+      font-size: 2em;
+      letter-spacing: 3px;
+    }
+    header p {
+      font-size: 1em;
+      color: #666;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .single, .double div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .single img, .double img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .quote {
+      margin-top: 8px;
+      font-style: italic;
+      font-size: 0.9em;
+      color: #444;
+      text-align: center;
+    }
+
+    .double {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    @media (max-width: 600px) {
+      .double {
+        grid-template-columns: 1fr;
+      }
+      .navbar {
+        flex-direction: column;
+        font-size: 12px;
+      }
+      .navbar a {
+        margin: 5px 0 0 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="brand">UNDR</div>
+    <div>
+      <a href="secp.html">Home</a>
+      <a href="validation.html">Shop</a>
+      <a href="secondd3bots.html">Contact Us</a>
+      <a href="midlle.html.html">About Us</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <h1>UNDR</h1>
+    <p>Uplift • Never • Doubt • Rise</p>
+  </header>
+
+  <!-- Gallery -->
+  <div class="gallery">
+    <div class="single">
+      <img src="UNDR9.jpg" alt="Clothing Item 1">
+      <div class="quote">"Rise above limits."</div>
+    </div>
+
+    <div class="double">
+      <div>
+        <img src="UNDR1.jpg" alt="Clothing Item 2">
+        <div class="quote">"Confidence in every stitch."</div>
+      </div>
+      <div>
+        <img src="UNDR6.jpg" alt="Clothing Item 3">
+        <div class="quote">"Style that speaks."</div>
+      </div>
+    </div>
+
+    <div class="single">
+      <img src="UNDR7.jpg" alt="Clothing Item 4">
+      <div class="quote">"UNDR - Born to stand out."</div>
+    </div>
+
+    <div class="double">
+      <div>
+        <img src="UNDR4.jpg" alt="Clothing Item 5">
+        <div class="quote">"Wear your strength."</div>
+      </div>
+      <div>
+        <img src="UNDR5.jpg" alt="Clothing Item 6">
+        <div class="quote">"Elevate your vibe."</div>
+      </div>
+    </div>
+
+    <div class="single">
+      <img src="UNDR8.jpg" alt="Clothing Item 7">
+      <div class="quote">"Fashion that inspires."</div>
+    </div>
+
+    <div class="double">
+      <div>
+        <img src="UNDR2.jpg" alt="Clothing Item 8">
+        <div class="quote">"Uplift your journey."</div>
+      </div>
+      <div>
+        <img src="UNDR3.jpg" alt="Clothing Item 9">
+        <div class="quote">"Never doubt your power."</div>
+      </div>
+    </div>
+
+    <div class="single">
+      <img src="BACK.jpg" alt="Clothing Item 10">
+      <div class="quote">"MOVE with UNDR."</div>
+    </div>
+
+    <div class="single">
+      <img src="UNDR10.jpg" alt="Clothing Item 11">
+      <div class="quote">"Rise with UNDR."</div>
+    </div>
+
+    <div class="single">
+      <img src="BACKROUND.jpg" alt="Clothing Item 12">
+      <div class="quote">"VIBE with UNDR."</div>
+    </div>
+  </div>
+
+</body>
+</html>

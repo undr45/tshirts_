@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNDR Shop</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f9f9f9;
+      color: #222;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.5em;
+    }
+
+    .shop-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .product {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .product h2 {
+      font-size: 1.2em;
+      margin: 10px 0;
+    }
+
+    .product select {
+      margin: 10px 0;
+      padding: 5px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .product button {
+      background: #111;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .product button:hover {
+      background: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>UNDR SHOP</h1>
+  </header>
+
+  <div class="shop-container">
+
+    <!-- Product 1 -->
+    <div class="product">
+      <img src="BLACK SHIRTS 1.jpg" alt="T-shirt 1">
+      <h2>UNDR Classic</h2>
+      <p>R300</p>
+      <label for="size1">Select Size:</label>
+      <select id="size1">
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">XL</option>
+      </select>
+      <br>
+      <button onclick="buyNow('UNDR Classic Tee','pic1.jpg','size1')">Buy Now</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product">
+      <img src="BT10.jpg" alt="T-shirt 2">
+      <h2>UNDR Rise Tee</h2>
+      <p>R300</p>
+      <label for="size2">Select Size:</label>
+      <select id="size2">
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">XL</option>
+      </select>
+      <br>
+      <button onclick="buyNow('UNDR Rise Tee','pic2.jpg','size2')">Buy Now</button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product">
+      <img src="BT11.jpg" alt="T-shirt 3">
+      <h2>UNDR REFINE</h2>
+      <p>R300</p>
+      <label for="size3">Select Size:</label>
+      <select id="size3">
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">XL</option>
+      </select>
+      <br>
+      <button onclick="buyNow('UNDR Power Tee','pic3.jpg','size3')">Buy Now</button>
+    </div>
+
+  </div>
+
+  <!-- Product 3 -->
+    <div class="product">
+      <img src="BT12.jpg" alt="T-shirt 3">
+      <h2>UNDR MINILIST</h2>
+      <p>R300</p>
+      <label for="size3">Select Size:</label>
+      <select id="size3">
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">XL</option>
+      </select>
+      <br>
+      <button onclick="buyNow('UNDR Power Tee','pic3.jpg','size3')">Buy Now</button>
+    </div>
+
+  </div>
+
+
+  <!-- Product 3 -->
+    <div class="product">
+      <img src="BT13.jpg" alt="T-shirt 3">
+      <h2>UNDR DEMURE</h2>
+      <p>R300</p>
+      <label for="size3">Select Size:</label>
+      <select id="size3">
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">XL</option>
+      </select>
+      <br>
+      <button onclick="buyNow('UNDR Power Tee','pic3.jpg','size3')">Buy Now</button>
+    </div>
+
+  </div>
+
+
+  <!-- Product 3 -->
+    <div class="product">
+      <img src="BT2.jpg" alt="T-shirt 3">
+      <h2>UNDR CULTURE</h2>
+      <p>R300</p>
+      <label for="size3">Select Size:</label>
+      <select id="size3">
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">XL</option>
+      </select>
+      <br>
+      <button onclick="buyNow('UNDR Power Tee','pic3.jpg','size3')">Buy Now</button>
+    </div>
+
+  </div>
+
+
+    <!-- Product 3 -->
+    <div class="product">
+      <img src="BT3.jpg" alt="T-shirt 3">
+      <h2>UNDR TOXIC</h2>
+      <p>R300</p>
+      <label for="size3">Select Size:</label>
+      <select id="size3">
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">XL</option>
+      </select>
+      <br>
+      <button onclick="buyNow('UNDR Power Tee','pic3.jpg','size3')">Buy Now</button>
+    </div>
+
+  </div>
+
+
+    <!-- Product 3 -->
+    <div class="product">
+      <img src="BT9.jpg" alt="T-shirt 3">
+      <h2>UNDR NOVA</h2>
+      <p>R300</p>
+      <label for="size3">Select Size:</label>
+      <select id="size3">
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">XL</option>
+      </select>
+      <br>
+      <button onclick="buyNow('UNDR Power Tee','pic3.jpg','size3')">Buy Now</button>
+    </div>
+
+  </div>
+
+
+    <!-- Product 3 -->
+    <div class="product">
+      <img src="BT4.jpg" alt="T-shirt 3">
+      <h2>UNDR CLOUSURE</h2>
+      <p>R300</p>
+      <label for="size3">Select Size:</label>
+      <select id="size3">
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">XL</option>
+      </select>
+      <br>
+      <button onclick="buyNow('UNDR Power Tee','pic3.jpg','size3')">Buy Now</button>
+    </div>
+
+  </div>
+
+
+    <!-- Product 3 -->
+    <div class="product">
+      <img src="BT6.jpg" alt="T-shirt 3">
+      <h2>UNDR SUNRISE</h2>
+      <p>R300</p>
+      <label for="size3">Select Size:</label>
+      <select id="size3">
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">XL</option>
+      </select>
+      <br>
+      <button onclick="buyNow('UNDR Power Tee','pic3.jpg','size3')">Buy Now</button>
+    </div>
+
+  </div>
+
+  <!-- Product 3 -->
+    <div class="product">
+      <img src="BT7.jpg" alt="T-shirt 3">
+      <h2>UNDR DELICATE</h2>
+      <p>R300</p>
+      <label for="size3">Select Size:</label>
+      <select id="size3">
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">XL</option>
+      </select>
+      <br>
+      <button onclick="buyNow('UNDR Power Tee','pic3.jpg','size3')">Buy Now</button>
+    </div>
+
+  </div>
+
+
+  <!-- Product 3 -->
+    <div class="product">
+      <img src="BT8.jpg" alt="T-shirt 3">
+      <h2>UNDR WHISPERS</h2>
+      <p>R300</p>
+      <label for="size3">Select Size:</label>
+      <select id="size3">
+        <option value="S">Small</option>
+        <option value="M">Medium</option>
+        <option value="L">Large</option>
+        <option value="XL">XL</option>
+      </select>
+      <br>
+      <button onclick="buyNow('UNDR Power Tee','pic3.jpg','size3')">Buy Now</button>
+    </div>
+
+  </div>
+
+
+  
+  <script>
+  function buyNow(productName, imageUrl, sizeId) {
+    // Get selected size
+    let size = document.getElementById(sizeId).value;
+
+    // Your WhatsApp number in international format
+    let phone = "27814925198"; // <-- Replace with your number
+
+    // Prepare message
+    let message = `Hello, I want to order this T-shirt: ${productName}\nSize: ${size}\nImage: ${window.location.origin}/${imageUrl}`;
+
+    // WhatsApp link
+    let url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+
+    // Open WhatsApp
+    window.open(url, '_blank');
+  }
+</script>

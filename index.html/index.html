@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to UNDR.</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Background container */
+    .container {
+      display: flex;
+      height: 100vh;
+      width: 100%;
+    }
+
+    /* Each half of the screen */
+    .half {
+      flex: 1;
+    }
+
+    .half img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* makes it fill without distortion */
+    }
+
+    /* Overlay text */
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.6); 
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+
+    p {
+      max-width: 700px;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      padding: 12px 30px;
+      background: #0703f1;
+      color: rgb(54, 243, 7);
+      font-size: 1.1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #3003f8;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+    <div class="half">
+      <img src="BACKROUND.jpg" alt="Upload Picture 2">
+    </div>
+  </div>
+
+  <div class="half">
+      <img src="BACKROUND.jpg" alt="Upload Picture 2">
+    </div>
+  </div>
+
+  <div class="overlay">
+    <h1>Welcome to UNDR.</h1>
+    <p>
+      A journey of a thousand miles begins with a single step.  
+      UNDR. is more than just a brand – it’s a movement to **Uplift, Never Doubt, and Rise**.  
+      Step into a world where fashion meets purpose, and style tells your story.
+    </p>
+    <a href="secp.html" class="btn">Continue</a>
+  </div>
+
+</body>
+</html>
